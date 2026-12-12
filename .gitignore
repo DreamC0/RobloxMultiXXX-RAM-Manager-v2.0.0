@@ -1,0 +1,34 @@
+# Secrets & Environment
+.env
+.env.*
+*.key
+*.pem
+credentials*
+secrets*
+
+# Local runtime config / data
+data/
+settings.json
+
+# Python caches & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# PyInstaller build artifacts & binaries (upload EXE to GitHub Releases instead)
+build/
+dist/
+*.manifest
+
+# Editor & OS temporary files
+.vscode/
+.idea/
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
