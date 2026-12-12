@@ -21,12 +21,6 @@ The application focuses on making it easier to manage multiple running Roblox cl
 
 It combines process monitoring, memory management, and window organization in one lightweight Windows application.
 
-## Screenshots
-
-### Main Dashboard
-
-![RobloxMultiXXX RAM Manager Dashboard](assets/screenshot.png)
-
 ## Features
 
 ### 1. Multi-Client Management
