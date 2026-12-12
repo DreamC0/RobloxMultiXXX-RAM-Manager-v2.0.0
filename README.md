@@ -204,9 +204,7 @@ Special thanks to the open-source community and developers whose work and contri
 
 ## License
 
-A license has not yet been selected.
-
-A LICENSE file will be added before the project is officially published as open source.
+© 2026 DreamCo. Licensed under the MIT License.
 
 If this project incorporates third-party code, its original licensing terms and attribution requirements must be respected.
 
